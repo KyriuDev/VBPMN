@@ -77,23 +77,8 @@ public class VbpmnValidator implements ModelValidator
 
 			if (!result)
 			{
-				final String bcgFileName;
-				final String dotFileName;
-
-				if (options.contains("property-implied")
-					|| options.contains("property-and"))
-				{
-					bcgFileName = "evaluator.bcg";
-					dotFileName = "counterexample.dot";
-				}
-				else
-				{
-					bcgFileName = "bisimulator.bcg";
-					dotFileName = "bisimulator.dot";
-				}
-
-				final File bcgFile = new File(this.outputFolder + File.separator + bcgFileName);
-				final String dotBcg = this.generateDotFile(bcgFile.getAbsolutePath(), dotFileName);
+				final File bcgFile = new File(this.outputFolder + File.separator + "diag.bcg");
+				final String dotBcg = this.generateDotFile(bcgFile.getAbsolutePath(), "diag.dot");
 				builder.append("|")
 						.append(dotBcg);
 			}

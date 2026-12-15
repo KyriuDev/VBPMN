@@ -19,9 +19,9 @@ public class Test32 extends GenericTest
 	//Process formula checking properties (null if comparison mode)
 	private static final String PROPERTY_MODE = "property-implied";        //Mode of property verification
 	private static final String FORMULA_ARG = "--formula";                //--formula
-	private static final String FORMULA = "true";                        //MCL formula to verify
+	private static final String FORMULA = "false";                        //MCL formula to verify
 	//Expected result of the test
-	private static final boolean EXPECTED_RESULT = true;
+	private static final boolean EXPECTED_RESULT = false;
 
 	@Test
 	public void test() throws IOException
